@@ -1,1 +1,1 @@
-{"name":"별비서","short_name":"별비서","start_url":"./","scope":"./","display":"standalone","background_color":"#f1f8f5","theme_color":"#008575","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name": "별비서", "short_name": "별비서", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f1f8f5", "theme_color": "#008575", "icons": [{"src": "icon-v18.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "apple-touch-icon-v18.png", "sizes": "180x180", "type": "image/png", "purpose": "any"}]}
