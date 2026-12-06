@@ -30,3 +30,10 @@ v1.6: 로그인 실패 지연 재실행 후 유지(localStorage, 삭제 시 우�
 v2.0: 최초 시안 원본 해상도 캐릭터 크롭, 홈 일정/할 일 간결한 행, 날짜 표시 및 주간 달력 개선. 홈 항목을 누르면 수정/삭제 화면으로 이동. 기존 저장 구조 및 아이콘 유지. iOS 실기기 미검증.
 
 v2.1 검증 후보: 입력창 정렬, 접근성 포커스, 로그인 카드 너비, 명함 미리보기, 일정 시간순 정렬, 저장 실패 시 상태 복원 개선. 기존 IndexedDB 이름 및 암호화 방식 유지. Chromium 실행 검증은 환경 정책으로 차단됨. 아이폰 검증 및 보안 감사 미완료. OCR, Face ID, 종료 상태 푸시 미지원. 업데이트 전 백업 필수.
+
+V2.2: transparent mascot assets; local time and weekend greeting. No company logos in new assets.
+
+V2.3: male/female weekday rotation, duo lunch/weekend, transparent assets; no storage schema change.
+
+
+v2.4: original-style hairless male and brown-haired female appear together in six time-based scenes. Soft edge fade, not fully isolated transparency. Existing storage unchanged. iPhone rendering not tested.
